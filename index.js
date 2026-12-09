@@ -1,5 +1,5 @@
-import { handleProxy } from './apis/proxy.js';
-import { handleVisit } from './apis/visit.js';
+import { handleProxy } from './src/apis/proxy.js';
+import { handleVisit } from './src/apis/visit.js';
 
 const routes = {
     '/v1/users': () => new Response('用户列表'),
