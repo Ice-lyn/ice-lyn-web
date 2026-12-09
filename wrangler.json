@@ -2,6 +2,12 @@
   "name": "ice-lyn-web",
   "main": "src/index.js",
   "compatibility_date": "2026-12-09",
+  "kv_namespaces": [
+    {
+      "binding": "counter",
+      "id": "d25d6c067774469abd8dae340ec1c4c9"
+    }
+  ],
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
